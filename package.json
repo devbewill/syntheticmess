@@ -1,0 +1,9 @@
+{
+  "name": "syntheticmess",
+  "version": "1.0.0",
+  "private": true,
+  "description": "syntheticmess.xyz — Flat typographic archive of vibecoded projects",
+  "scripts": {
+    "dev": "npx serve ."
+  }
+}
