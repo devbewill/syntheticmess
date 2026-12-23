@@ -1,17 +1,17 @@
 <!doctype html>
-<html lang="it" data-theme="dark">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#0b0b0a" />
     <meta
       name="description"
-      content="syntheticmess.xyz — Archivio di esperimenti, tool e micro-app vibecoded."
+      content="syntheticmess.xyz — A flat archive of vibecoded experiments, tools, and micro-apps."
     />
     <meta property="og:title" content="syntheticmess.xyz — Vibecoded Archive" />
     <meta
       property="og:description"
-      content="Esperimenti, tool e micro-app vibecoded: pochi fronzoli, costruiti veloci per risolvere problemi veri."
+      content="Vibecoded experiments, tools, and micro-apps: zero fluff, shipped fast to solve real problems."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://syntheticmess.xyz" />
@@ -39,7 +39,7 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <!-- Cursore magnetico flat (solo desktop pointer: fine) -->
+    <!-- Flat magnetic cursor (desktop pointer: fine only) -->
     <div class="cursor-pill" id="cursor-pill" aria-hidden="true">OPEN LIVE ↗</div>
 
     <!-- Top Masthead -->
@@ -53,13 +53,13 @@
         <span class="masthead-status" id="archive-count">ARCHIVE // 01</span>
 
         <div class="masthead-controls">
-          <div class="swatches" role="group" aria-label="Colore accento">
+          <div class="swatches" role="group" aria-label="Accent color">
             <button type="button" class="swatch" data-set-accent="violet" style="--sw:#bf7dff" title="Violet"></button>
             <button type="button" class="swatch" data-set-accent="pink" style="--sw:#ff2e93" title="Pink"></button>
             <button type="button" class="swatch" data-set-accent="lime" style="--sw:#ccff00" title="Acid Lime"></button>
             <button type="button" class="swatch" data-set-accent="cyan" style="--sw:#00e5ff" title="Cyan"></button>
           </div>
-          <button type="button" class="theme-btn" id="theme-toggle" aria-label="Cambia tema">
+          <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">
             LIGHT
           </button>
         </div>
@@ -71,7 +71,7 @@
       <div class="wrap">
         <p class="eyebrow">
           <span class="sq" aria-hidden="true"></span>
-          <span>INDICE ESPERIMENTI VIBECODED · DAL 2026</span>
+          <span>VIBECODED EXPERIMENT INDEX · EST. 2026</span>
         </p>
 
         <h1 class="display" id="hero-title" data-scramble="SYNTHETIC MESS">
@@ -83,17 +83,17 @@
 
         <div class="hero-grid">
           <p class="manifesto">
-            Un archivio vivo di <strong>tool, dashboard e micro-app vibecoded</strong>.
-            Costruiti veloci, senza fronzoli, pensati per essere aperti e usati davvero.
+            A living archive of <strong>vibecoded tools, dashboards, and micro-apps</strong>.
+            Built fast, stripped of fluff, meant to be opened and actually used.
           </p>
           <div class="hero-meta">
             <div>
-              <span class="meta-k">PROGETTI ONLINE</span>
+              <span class="meta-k">LIVE PROJECTS</span>
               <strong class="meta-v" id="hero-count">01</strong>
             </div>
             <div>
-              <span class="meta-k">ULTIMO RILASCIO</span>
-              <strong class="meta-v" id="hero-latest">23 DIC 2026</strong>
+              <span class="meta-k">LATEST DROP</span>
+              <strong class="meta-v" id="hero-latest">23 DEC 2026</strong>
             </div>
           </div>
         </div>
@@ -110,18 +110,18 @@
     <!-- Projects Showcase -->
     <main class="wrap main">
       <div class="section-head">
-        <span class="eyebrow"><span class="sq" aria-hidden="true"></span><span>PROGETTI PUBBLICATI</span></span>
-        <span class="section-hint">CLICCA UNA VOCE PER APRIRE L'APP LIVE ↗</span>
+        <span class="eyebrow"><span class="sq" aria-hidden="true"></span><span>SHIPPED PROJECTS</span></span>
+        <span class="section-hint">CLICK ANY ENTRY TO LAUNCH LIVE ↗</span>
       </div>
 
-      <section class="projects" id="projects-root" aria-label="Lista progetti"></section>
+      <section class="projects" id="projects-root" aria-label="Project list"></section>
 
       <!-- Next slot teaser -->
       <div class="next-slot" id="next-slot" aria-hidden="true">
         <span class="next-num" id="next-num">02</span>
         <div class="next-copy">
-          <span class="next-label">PROSSIMO ESPERIMENTO</span>
-          <p>Spazio pronto per la prossima idea costruita di notte.</p>
+          <span class="next-label">NEXT EXPERIMENT</span>
+          <p>Slot reserved for the next late-night vibecoded build.</p>
         </div>
       </div>
     </main>

@@ -48,7 +48,7 @@ if (PROJECTS.length > 0) {
 
             <div class="project-tags">${tagsHtml}</div>
 
-            <span class="project-cta">APRI PROGETTO ↗</span>
+            <span class="project-cta">OPEN PROJECT ↗</span>
           </div>
 
           <div class="project-stage">
